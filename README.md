@@ -189,7 +189,7 @@ Ou use direto a versão online: **https://entrar.streamlit.app**
 
 ## Autores
 
-| [<img src="https://github.com/Urubu-Card.png" width="80"><br>Eduardo da Silva Oliveira](https://github.com/Urubu-Card) | [<img src="https://github.com/USUARIO-DA-BIANCA.png" width="80"><br>Bianca Oliveira](https://github.com/USUARIO-DA-BIANCA) |
+| [<img src="https://github.com/Urubu-Card.png" width="80"><br>Eduardo da Silva Oliveira](https://github.com/Urubu-Card) | [<img src="https://github.com/BinAlmeida.png" width="80"><br>Bianca Oliveira](https://github.com/BinAlmeida) |
 |:---:|:---:|
 
 ## Agradecimentos
